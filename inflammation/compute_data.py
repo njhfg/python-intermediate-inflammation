@@ -11,7 +11,6 @@ class CSVDataSource:
     """
     Loads all the inflammation CSV files within a specified directory.
     """
-
     
     def __init__(self, dir_path):
         self.dir_path = dir_path

@@ -1,6 +1,7 @@
 from unittest.mock import Mock
 from inflammation.compute_data import analyse_data
 import numpy.testing as npt
+import os
 
 def test_analyse_data_mock_source():
     from inflammation.compute_data import analyse_data
